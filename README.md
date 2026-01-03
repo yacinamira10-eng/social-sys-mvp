@@ -6,7 +6,7 @@ A simplified system for managing social programs: citizen registration, applicat
 
 The goal of this branch (mvp-db) is to set up configuration files and prepare the table design in the Oracle database.
 
-Technologies Used
+# Technologies Used
 
 Language: Python
 
